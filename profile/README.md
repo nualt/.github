@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/nualt/.github/main/assets/header.svg" width="100%" alt="nualt" />
 
-<img src="https://raw.githubusercontent.com/nualt/.github/main/assets/headline.svg" width="100%" alt="Creative web development / open-source tools / small digital systems with a point of view" />
+<img src="https://raw.githubusercontent.com/nualt/.github/main/assets/headline.svg" width="100%" alt="Creative web development / open-source tools / small digital systems with a point of view / AI consulting firm" />
 
 <img src="https://raw.githubusercontent.com/nualt/.github/main/assets/title-about.svg" width="100%" alt="About" />
 
